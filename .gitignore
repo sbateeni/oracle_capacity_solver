@@ -1,0 +1,28 @@
+﻿.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Node
+node_modules/
+
+# Env & secrets
+.env
+.env.*
+*.pkl
+*.session
+*.key
+*.pem
+oci_config.ini
+
+# IDE / AI tools
+.qoder/
+.vscode/
+.idea/
+oci_config.ini

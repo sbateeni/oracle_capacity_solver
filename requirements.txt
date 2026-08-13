@@ -1,0 +1,8 @@
+# Install in venv: pip install -r requirements.txt
+oci>=2.100.0
+cryptography>=41.0.0
+# oci-cli is optional; Windows long paths may break install.
+# oci-cli>=3.0.0
+
+
+oracle-oci-sdk-python>=3.0.0
